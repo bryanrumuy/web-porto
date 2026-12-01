@@ -92,7 +92,7 @@ export const projects = [
       "Spending tracking: transactions by category, a budget, a monthly saving goal, history, charts and a monthly analysis, with Google sign-in and per-user data in Supabase.",
       "Built to be shared: a roast turns into an image card to post on social media, and the app installs on a phone as a progressive web app.",
       "Built with React, Vite, Zustand and Recharts.",
-      "Limits: it is a prototype that has only run on my own machine, and it has not been published or deployed. The Pro plan and its payment screen are a simulation and charge nothing. There are no automated tests. The roast text is in Indonesian, and the sign-up page's user counts are placeholder copy, not real numbers.",
+      "Limits: it is a prototype that has only run on my own machine, and it has not been published or deployed. The Pro plan and its payment screen are a simulation and charge nothing. There are no automated tests. The roast text is in Indonesian.",
     ],
   },
   {
@@ -296,6 +296,13 @@ export const projectShots: Readonly<
       note: "Screenshots of the running app in local mode with fictional demo spending. The interface is in Indonesian. The AI roast needs the live Supabase function and an OpenAI key, so it is not shown here.",
       shots: [
         {
+          src: "/projects/roast-my-spending/landing.webp",
+          label: "Landing",
+          caption:
+            "Landing: a light, Wise-inspired layout with a split hero. Pick a roast level and see a sample roast card before trying the app, with no sign-up.",
+          alt: "Roast My Spending landing page with a large headline asking how honest you are about your wallet, a lime call-to-action button, and a card with Gentle, Nyelekit and Brutal level buttons above a dark sample roast.",
+        },
+        {
           src: "/projects/roast-my-spending/dashboard.webp",
           label: "Dashboard",
           caption:
@@ -306,7 +313,7 @@ export const projectShots: Readonly<
           src: "/projects/roast-my-spending/insights.webp",
           label: "Insights",
           caption:
-            "Insights: a donut of spending by category, this week against last week, a daily bar chart and trend line, and the Pro monthly analysis with the biggest category.",
+            "Insights: the roast card, a donut of spending by category, this week against last week, a daily bar chart and trend line, and the Pro monthly analysis with the biggest category.",
           alt: "Three phone screens of the app: a donut chart of spending by category, a weekly bar chart with a daily trend line, and a monthly analysis sheet listing spending per category.",
         },
       ],
