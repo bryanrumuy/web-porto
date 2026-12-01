@@ -7,7 +7,7 @@ export const profile = {
     "I build full-stack web systems and AI solutions that solve real business problems.",
   facts: [
     { label: "Based in", value: "Surabaya, Indonesia" },
-    { label: "Experience", value: "6 projects, 3 of them for clients" },
+    { label: "Experience", value: "8 projects, 3 of them for clients" },
     {
       label: "Open to",
       value: "Data Scientist, Web Developer and AI Automation roles",
@@ -78,6 +78,21 @@ export const projects = [
       "Reports and operations: Word, Excel (with live formulas) and PDF files on request, optional Telegram reports and approval buttons, a monthly AI token cap, role-based accounts, rate-limited login, and settings encrypted with Windows DPAPI.",
       "Two languages: the interface and the AI prompts ship in Indonesian and English, translated at load time from one code base.",
       "Limits: it is a prototype that runs on one machine and is not exposed to the internet. The language layer has its own test, but a full regression suite for the rest is still to be written. The demo uses fictional contractor documents.",
+    ],
+  },
+  {
+    title: "Roast My Spending: AI Expense Tracker",
+    context: "Personal project, May 2026 (prototype)",
+    tone: "amber",
+    description:
+      "A mobile-first web app where you log daily spending and an AI roasts it with your real numbers, then gives one concrete tip to save money. Made for fun and sharing, in Indonesian.",
+    points: [
+      "Roast with real data: after each purchase, a Supabase Edge Function sends the new item, today's total, budget used, days left in the month and this week versus last week to an OpenAI model. The prompt forces it to name the item and amount, so the roast is not generic, and it returns a roast plus a saving tip as JSON.",
+      "Three roast levels: Gentle, Nyelekit (deadpan) and Brutal, each with its own tone, length and model temperature. A rule-based engine with a spending persona, a chaos score and tips also produces roasts without the AI.",
+      "Spending tracking: transactions by category, a budget, a monthly saving goal, history, charts and a monthly analysis, with Google sign-in and per-user data in Supabase.",
+      "Built to be shared: a roast turns into an image card to post on social media, and the app installs on a phone as a progressive web app.",
+      "Built with React, Vite, Zustand and Recharts.",
+      "Limits: it is a prototype that has only run on my own machine, and it has not been published or deployed. The Pro plan and its payment screen are a simulation and charge nothing. There are no automated tests. The roast text is in Indonesian, and the sign-up page's user counts are placeholder copy, not real numbers.",
     ],
   },
   {
@@ -271,6 +286,28 @@ export const projectShots: Readonly<
           caption:
             "Follow-ups: the urgent allergy report is on top in red, followed by a catering enquiry and a refund request the assistant passed to the team, each with the bot's reply.",
           alt: "Alter dashboard follow-up queue with an urgent allergy message from one customer and cards for a vegan question, a catering discount request and a refund request, each with Reply and Done buttons.",
+        },
+      ],
+    },
+  ],
+  "Roast My Spending: AI Expense Tracker": [
+    {
+      name: "The app",
+      note: "Screenshots of the running app in local mode with fictional demo spending. The interface is in Indonesian. The AI roast needs the live Supabase function and an OpenAI key, so it is not shown here.",
+      shots: [
+        {
+          src: "/projects/roast-my-spending/dashboard.webp",
+          label: "Dashboard",
+          caption:
+            "Dashboard: the month's persona and streak, budget, spent and left, a saving goal, and the form to log a purchase, with today's items and the full history below.",
+          alt: "Three phone screens of the app: the dashboard with the Shopaholic Sultan persona and budget cards, the add-expense form with today's list and roast level buttons, and the history grouped by date.",
+        },
+        {
+          src: "/projects/roast-my-spending/insights.webp",
+          label: "Insights",
+          caption:
+            "Insights: a donut of spending by category, this week against last week, a daily bar chart and trend line, and the Pro monthly analysis with the biggest category.",
+          alt: "Three phone screens of the app: a donut chart of spending by category, a weekly bar chart with a daily trend line, and a monthly analysis sheet listing spending per category.",
         },
       ],
     },
@@ -662,6 +699,17 @@ export const projectStacks: Readonly<Record<string, readonly string[]>> = {
     "Word & Excel Generation",
     "Telegram Bot API",
     "i18n",
+  ],
+  "Roast My Spending: AI Expense Tracker": [
+    "React",
+    "Vite",
+    "Zustand",
+    "Recharts",
+    "Supabase",
+    "Edge Functions",
+    "OpenAI API",
+    "Prompt Engineering",
+    "Progressive Web App",
   ],
   "Office Finance System": [
     "PHP",
