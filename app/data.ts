@@ -653,6 +653,9 @@ export const projectLinks: Readonly<Record<string, ProjectLinks>> = {
     code: "https://github.com/bryanrumuy/BuildOffice-AI",
     demo: "/projects/buildoffice-ai/promo.mp4",
   },
+  "Roast My Spending: AI Expense Tracker": {
+    code: "https://github.com/bryanrumuy/roast-my-spending",
+  },
   "Alter: AI Customer-Service Assistant": {
     code: "https://github.com/bryanrumuy/alter-ai-assistant",
   },
